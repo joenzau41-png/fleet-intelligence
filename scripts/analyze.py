@@ -16,5 +16,6 @@ report = df.groupby(["vehicle_id", "driver"]).agg(
 report["km_per_litre"] = report["total_km"] / report["total_fuel"]
 report = report.round(1)
 
-print(report)
+#print(report)
+print(report.to_string())
 report.to_csv("data/vehicle_report.csv")
