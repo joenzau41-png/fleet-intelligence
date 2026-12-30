@@ -15,6 +15,19 @@ Finding waste in a 10-vehicle fleet using 90 days of **simulated** tracking data
 
 See the [recommendations](recommendations.md).
 
+## Machine learning
+An Isolation Forest (unsupervised) flagged the most unusual 10% of vehicle-days,
+using idle time, top speed and fuel efficiency.
+
+| Vehicle | Unusual days |
+|---|---|
+| V07 | 52 |
+| V03 | 23 |
+| V05 | 15 |
+
+It picked out the same three vehicles without being given their names, but
+missed many of their problem days, since it was limited to 90 of 900 rows.
+
 ## Tools
 Python, pandas, NumPy, SQL (SQLite), Matplotlib, Git
 
